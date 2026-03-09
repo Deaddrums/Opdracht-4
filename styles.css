@@ -1,0 +1,302 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+/*////////////////////////
+    Table of Contents
+    1. Global Styles
+    2. Typography
+    3. Layout
+        3.1 Reusables
+        3.2 Other
+    4. Areas
+        4.1 Header
+        4.2 Introduction
+        etc.
+    5. Media Queries
+////////////////////////*/
+
+/* ------------------------------- 1. Global Styles -------------------------------- */
+/*CSS reset*/
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+/*kleuren*/
+:root {
+    --paars:#5722CD;
+    --blauw:#4845E4;
+    --roze:#ED4385;
+    --text:#0C0C0C;
+    --lichtpaars:#F2F0FF;
+    --Lichtgrijs:#F3F6F9;
+    --Grijs:#7A7A7A;
+}
+body {
+font-family: 'Roboto Slab', serif;
+    color: var(--text);
+}
+
+button {
+    background-color: var(--roze);
+    color: #F3F6F9;
+    border-radius: 25px;
+    height: 50px;
+    width: 250px;
+    box-shadow: var(--text) 1px 1px 1px;
+}
+
+footer {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    background-color: var(--text);
+    color: var(--Lichtgrijs);
+    height: 20px;
+}
+/* ------------------------------- 2. Typography ----------------------------------- */
+button, input {
+    font-family: 'Roboto Slab', serif;
+}
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Merriweather', serif;
+    font-weight: 500;
+}
+h1  {
+    font-size: 50px;
+    line-height: 1.5;
+}
+p {
+    margin: 20px 0;
+    line-height: 10px;
+}
+
+/* ------------------------------- 3. Layout --------------------------------------- */
+
+/* --------------- 3.1 Reusables ----------------------- */
+.outer {
+    display: flex;
+    flex-direction: row;
+    /*border: #ED4385 1px solid;*/
+    justify-content: center;
+}
+
+.inner {
+display: flex;
+    flex-direction: column;
+    flex-basis: 1600px;
+    margin: 20px 20px 0 20px;
+    /*border: #0C0C0C 1px dashed;*/
+    gap: 10px;
+    /*border: #0C0C0C 2px solid;*/
+}
+.inner2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /*flex-basis: 1600px;*/
+    margin: 20px 20px 0 20px;
+    /*border: #0C0C0C 1px dashed;*/
+    gap: 10px;
+    color: #F3F6F9;
+    /*border: #0C0C0C 2px solid;*/
+    background: linear-gradient(90deg,rgba(72, 69, 228, 1) 0%, rgba(87, 34, 205, 1) 100%);
+}
+
+.inner3 {
+    display: flex;
+    flex-direction: column;
+    flex-basis: 500px;
+    gap: 20px;
+    margin: 20px;
+    padding: 20px;
+}
+.background-white {
+
+}
+.background-grey {
+
+    background-color: var(--Lichtgrijs);
+}
+.work-article {
+    display: flex;
+    flex-direction: row;
+    margin: 10px;
+    justify-content: space-evenly;
+    /*border: #0C0C0C 1px solid;*/
+}
+.work-div {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    /*border: #5722CD 1px solid;*/
+    margin: 20px;
+    padding: 40px;
+}
+.work-div img {
+    height: 75px;
+    width: 75px;
+}
+.work-article1 {
+    display: flex;
+    flex-direction: row-reverse;
+    margin: 10px;
+    justify-content: space-evenly;
+}
+.work-span {
+    /*border: #ED4385 1px solid;*/
+    /*flex-basis: 800px;*/
+    flex-grow: 0;
+    flex-shrink: 1;
+    padding: 40px;
+    max-width: 700px;
+}
+span img {
+    max-width: 100%;
+}
+.view-project {
+    color: #5722CD;
+}
+
+
+/* --------------- 3.2 Other --------------------------- */
+
+/* ------------------------------- 4. Areas ---------------------------------------- */
+
+/* --------------- 4.1 Header ------------------------- */
+header {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: var(--Lichtgrijs);
+    /*background-color: var(--blauw);*/
+    background: linear-gradient(90deg,rgba(72, 69, 228, 1) 0%, rgba(87, 34, 205, 1) 100%);
+position: relative;
+}
+
+nav {
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 40px;
+    /*border: #0C0C0C 1px solid;*/
+    max-width: 100%;
+}
+nav h3 {
+    /*border: #0C0C0C solid 1px;*/
+    padding: 10px;
+}
+
+div img {
+
+}
+.INTRO {
+display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-basis: 400px;
+    padding: 50px;
+    gap: 50px 50px;
+    position: relative;
+    /*border: #0C0C0C solid 3px;*/
+
+}
+
+.HEAD-IMG {
+ position: absolute;
+    bottom: 0;
+    left: 49%;
+    height: 75px;
+    width: 75px;
+
+}
+/* --------------- 4.2 Introduction ------------------- */
+.introduction {
+display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: var(--paars);
+
+    padding: 20px;
+    gap:20px;
+
+
+}
+.introduction {
+    max-height: 500px;
+    padding: 20px;
+    margin: 20px;
+    gap: 20px;
+
+}
+.introduction-article {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px
+
+}
+.TEXT {
+    color: var(--text);
+}
+.TEXT a {
+    color: var(--paars);
+}
+
+/* --------------- SERVICES ---------------------*/
+.services-wrapper {
+    display: flex;
+    flex-direction: row;
+    /*border: #0C0C0C 3px solid;*/
+    gap: 20px;
+
+}
+
+.services {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: flex-start;
+    border: var(--blauw) 3px solid;
+    margin: 10px;
+    padding: 10px;
+    color: #7A7A7A;
+    box-shadow: #7A7A7A 1px 1px 1px;
+}
+.services p{
+    line-height: 1.2;
+}
+
+.services H2 {
+    color: var(--paars);
+}
+.services img {
+    height: 75px;
+    width: 75px;
+}
+
+/*--------------------------------- FORM ------------------------------------*/
+.form {
+
+}
+input, text{
+    width: 100%;
+    padding: 15px;
+    border-radius: 5px;
+    border: none;
+    background-color: #eaeaea;
+}
+.inputtext{
+    height: 100px;
+}
+
+.butt {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ------------------------------- 5. Media Queries -------------------------------- */
+
