@@ -64,7 +64,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 h1  {
     font-size: 50px;
-    line-height: 10px;
+    line-height: 1.5;
 }
 p {
     margin: 20px 0;
@@ -77,17 +77,29 @@ p {
 .outer {
     display: flex;
     flex-direction: row;
-    border: #ED4385 1px solid;
+    /*border: #ED4385 1px solid;*/
     justify-content: center;
 }
 
 .inner {
 display: flex;
     flex-direction: column;
-    flex-basis: 1800px;
+    flex-basis: 1600px;
     margin: 20px;
-    border: #0C0C0C 1px dashed;
+    /*border: #0C0C0C 1px dashed;*/
     gap: 10px;
+    /*border: #0C0C0C 2px solid;*/
+}
+.inner2 {
+    display: flex;
+    flex-direction: column;
+    flex-basis: 1600px;
+    margin: 20px;
+    /*border: #0C0C0C 1px dashed;*/
+    gap: 10px;
+    color: #F3F6F9;
+    background: linear-gradient(90deg,rgba(72, 69, 228, 1) 0%, rgba(87, 34, 205, 1) 100%);
+
 }
 .background-white {
 
@@ -100,14 +112,15 @@ display: flex;
     flex-direction: row;
     margin: 10px;
     justify-content: space-evenly;
-    border: #0C0C0C 1px solid;
+    /*border: #0C0C0C 1px solid;*/
 }
 .work-div {
     display: flex;
     flex-direction: column;
     justify-content: space-evenly;
-    border: #5722CD 1px solid;
+    /*border: #5722CD 1px solid;*/
     margin: 20px;
+    padding: 40px;
 }
 .work-div img {
     height: 75px;
@@ -120,10 +133,12 @@ display: flex;
     justify-content: space-evenly;
 }
 .work-span {
-    border: #ED4385 1px solid;
-    flex-basis: 800px;
+    /*border: #ED4385 1px solid;*/
+    /*flex-basis: 800px;*/
     flex-grow: 0;
     flex-shrink: 1;
+    padding: 40px;
+    max-width: 700px;
 }
 span img {
     max-width: 100%;
@@ -131,6 +146,8 @@ span img {
 .view-project {
     color: #5722CD;
 }
+
+
 /* --------------- 3.2 Other --------------------------- */
 
 /* ------------------------------- 4. Areas ---------------------------------------- */
@@ -150,7 +167,7 @@ nav {
     display: flex;
     flex-direction: row-reverse;
     gap: 40px;
-    border: #0C0C0C 1px solid;
+    /*border: #0C0C0C 1px solid;*/
     max-width: 100%;
 }
 nav h3 {
@@ -170,7 +187,7 @@ display: flex;
     padding: 50px;
     gap: 50px 50px;
     position: relative;
-    border: #0C0C0C solid 3px;
+    /*border: #0C0C0C solid 3px;*/
 
 }
 
@@ -190,9 +207,17 @@ display: flex;
     align-items: center;
     color: var(--paars);
 
+    padding: 20px;
+    gap:20px;
+
+
 }
-.introduction p {
-    color: var(--text);
+.introduction {
+    max-height: 500px;
+    padding: 20px;
+    margin: 20px;
+    gap: 20px;
+
 }
 .introduction-article {
     display: flex;
@@ -207,5 +232,42 @@ display: flex;
 .TEXT a {
     color: var(--paars);
 }
+
+/* --------------- SERVICES ---------------------*/
+.services-wrapper {
+    display: flex;
+    flex-direction: row;
+    /*border: #0C0C0C 3px solid;*/
+    gap: 20px;
+
+}
+
+.services {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: flex-start;
+    border: var(--blauw) 3px solid;
+    margin: 10px;
+    padding: 10px;
+    color: #7A7A7A;
+}
+.services p{
+    line-height: 1.2;
+}
+
+.services H2 {
+    color: var(--paars);
+}
+.services img {
+    height: 75px;
+    width: 75px;
+}
+
+/*--------------------------------- FORM ------------------------------------*/
+.form {
+
+}
+
 /* ------------------------------- 5. Media Queries -------------------------------- */
 
